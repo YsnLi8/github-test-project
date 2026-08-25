@@ -1,0 +1,12 @@
+.gradle/
+build/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+out/
+*.class
+.DS_Store
+.env
+*.log
